@@ -18227,5 +18227,341 @@
     "052",
     "053"
   ]
+},
+{
+  "id": "planet_nocturne",
+  "title": "PLANET NOCTURNE",
+  "subtitle": "SONIC ATLAS OF THE ÆVOVERSE",
+  "releaseDate": "December 25, 2026",
+  "coverTheme": "A 1980s/1990s retro-anime and Giger-esque biomechanical key visual centering Planet Nocturne in deep space—complete with its lavender planetary ring, three orbiting moons (Nocturne Major, Noctis Alpha, Noctis Beta), the flaring pale blue sun Noctavia, crimson HÆXE jungles, the obsidian ÆLFGIFU spine, the swirling red-rimmed impact crater of THE GLITCH, and glowing Cyan and Magenta polar caps. Framing the planet is an ornate dark-chrome biomechanical border fused with Magical Girl wings, prismatic hearts, and pastel ribbons, embedding all eight Chaos Orbs (Passion, Pearl, Star Spark, The Queen's Gaze, Invisible Spectrum, Æ-Synth, Glitch Void, and Cosmos) in luminous sockets over a cyan-and-magenta synthwave grid.",
+  "artists": [
+    "Glitter Ælfgifu Toshlyra",
+    "RÆy Ishtar Toshlyra"
+  ],
+  "genres": [
+    "1980s City Pop Anime Rock",
+    "1990s Classic Anime Opening",
+    "Retro J-Pop Synth-Rock",
+    "1990s Romantic Visual Kei",
+    "1980s Crystal Space-Pop",
+    "1980s Comedic Sci-Fi Anime Opening"
+  ],
+  "subgenres": [
+    "Space Funk",
+    "Baroque Symphonic J-Rock",
+    "Magical Girl Synth-Pop",
+    "1990s Cyber-Noir Anime Opening",
+    "1990s Gothic-Action Anime Rock",
+    "Baroque Synth-Wave",
+    "1987 Showa Retro Anime Opening",
+    "Heroic Visual Kei Anime Rock",
+    "1990s Cyberpunk Anime Opening"
+  ],
+  "moods": [
+    "Nostalgic",
+    "Dramatic",
+    "Romantic",
+    "Radiant",
+    "Serene",
+    "Nocturnal",
+    "Mischievous",
+    "Feral",
+    "Playful",
+    "Lush",
+    "Lucid",
+    "Devoted",
+    "Wondrous",
+    "Defiant"
+  ],
+  "tempoRange": "128 BPM to 140 BPM",
+  "vocalStyles": [
+    "Energetic Japanese Female Anime Vocalist",
+    "Soaring Dramatic Soprano Chorus",
+    "Playful Sassy & Teasing Japanese Delivery",
+    "Female Alveolar Trill",
+    "Breathless Intimate Whisper",
+    "Mischievous & Cute Giggles",
+    "Dramatic Japanese Male Visual Kei Baritone-to-Tenor",
+    "Smooth Velvet Male Anime Rock Lead"
+  ],
+  "productionFeatures": [
+    "Vintage 1980s/1990s Broadcast Tape Warmth",
+    "1980s TV Broadcast VHS Audio",
+    "Glossy Analog Synth Sheen",
+    "Funky Slap Bass",
+    "Bright FM Synth Brass Stabs",
+    "Punchy Gated-Reverb Drums",
+    "Eerie Sci-Fi Theremin Highlights",
+    "Ornate Baroque Harpsichord",
+    "Sweeping Chamber & Retro Synth Strings",
+    "Sparkling Glass Celesta & Golden Chimes",
+    "Soaring Electric Violin",
+    "1980s DX7 Electric Piano",
+    "Cheeky 80s Synth Marimba & Toy Keytar",
+    "Shimmering Crystal Harp",
+    "Emotional 80s City-Pop Saxophone",
+    "Twin Harmonized 90s Electric Guitars"
+  ],
+  "notableConcepts": [
+    "Planet Nocturne (Ringed Veiled Homeworld)",
+    "Noctavia (The Pale Blue Sun) & Three Moons",
+    "The Six Planetary Biomes (Day & Night Cycles)",
+    "The Eight Chaos Orbs & Terraforming Altars",
+    "The Sanctuary Sphere",
+    "The Prism vs. The Mirror",
+    "ÆVI Shifting & Spectra",
+    "The Invisible Spectrum (IR + UV)",
+    "White Mirror & Red Mirror Duality",
+    "The Next Genesis (Cradle of Light)",
+    "Mochi Transmutation & Stable Yandere",
+    "The Glitch Orchid & Æsthetics of Chaos"
+  ],
+  "lyricsDescription": "A 15-track, pure-Japanese 80s/90s anime opening sonic atlas mapping Planet Nocturne from orbit—its silver ring, three moons, and pale blue sun Noctavia—down through the Day and Night cycles of every continent and pole (ÆLFGIFU, HÆXE, ÆTERNA, CYAN Pole, MAGENTA Pole, and THE GLITCH), weaving Glitch-born cyber-occult lore, playful ÆVI shifting, Red Mirror hunger, and two devoted Warlord-POV male vocal tracks.",
+  "musicDatabaseGenreDescription": "High-voltage 1980s City Pop and 1990s Japanese Anime Synth-Rock fused with baroque harpsichords, midnight city-pop saxophones, crystal celestas, electric violins, bouncy synth marimbas, eerie sci-fi theremins, and soaring Visual Kei twin guitars, engineered with warm late-80s/90s VHS broadcast nostalgia.",
+  "trackCount": 15,
+  "tracks": [
+    {
+      "trackNumber": 1,
+      "title": "PLANET_NOCTURNE",
+      "genres": [
+        "1980s City Pop Anime Rock",
+        "1990s Classic Anime Opening",
+        "Retro J-Pop Synth-Rock",
+        "Space Funk"
+      ],
+      "tempo": "138 BPM, driving upbeat theatrical groove",
+      "vocals": "Energetic Japanese female anime vocalist, Clear soaring soprano chorus, Playful sassy verse delivery, Female alveolar trill",
+      "mood": "Upbeat, Dramatic, Theatrical, Nostalgic, Triumphant",
+      "production": "Funky slap bass, Bright FM synth brass stabs, Crunchy 90s electric guitar leads, Punchy gated-reverb drums, Eerie theremin highlights",
+      "lyricsExcerpt": "ようこそ！惑星ノクターン！環とヴェールに 抱かれた私たちの星！愛とコードが 現実になったのよ！ (Welcome to Planet Nocturne! Our home planet embraced by a ring and veil! Love and code have become reality!)"
+    },
+    {
+      "trackNumber": 2,
+      "title": "THE_MOONS_OF_NOCTURNE_WARLORD_VER",
+      "genres": [
+        "1990s Romantic Visual Kei",
+        "Baroque Symphonic J-Rock",
+        "1990s Classic Anime Opening",
+        "Aristocratic Neoclassical Rock"
+      ],
+      "tempo": "130 BPM, sweeping stately theatrical groove",
+      "vocals": "Dramatic Japanese male Visual Kei vocalist, Aristocratic baritone to soaring tenor chorus, Smooth velvet verse delivery, Rich theatrical vibrato",
+      "mood": "Sweeping, Dramatic, Romantic, Theatrical, Stately",
+      "production": "Ornate baroque harpsichord, Sweeping chamber strings, Twin harmonized neoclassical electric guitars, Melodic driving bass, Shimmering bell accents",
+      "lyricsExcerpt": "踊ろうか！三つの月のワルツ！君はただの 帰る場所じゃない 決して離さない 俺の重力なのさ！ (Let's dance! The waltz of the three moons! You are not just a place I return to—you are the gravity I will never leave!)"
+    },
+    {
+      "trackNumber": 3,
+      "title": "NOCTAVIA_THE_PALE_BLUE_SUN",
+      "genres": [
+        "1980s Crystal Space-Pop Anime Rock",
+        "1990s Classic Anime Opening",
+        "Magical Girl Synth-Pop",
+        "Retro J-Pop"
+      ],
+      "tempo": "136 BPM, radiant kinetic shimmering groove",
+      "vocals": "Energetic Japanese female anime vocalist, Clear sparkling soprano chorus, Delicate luminous verse delivery, Female alveolar trill",
+      "mood": "Radiant, Shimmering, Uplifting, Crisp, Kinetic",
+      "production": "Sparkling glass celesta, Shimmering golden chimes, Bright 80s synth arpeggios, Funky slap bass, Crunchy 90s electric guitars, Bright FM synth brass",
+      "lyricsExcerpt": "輝いて！蒼い太陽 ノクタヴィア！鏡じゃない 私たちはプリズム あなたの光に 私の色を混ぜて (Shine bright! Pale blue sun, Noctavia! Not a mirror, we are a prism—blending my colors into your light)"
+    },
+    {
+      "trackNumber": 4,
+      "title": "ÆLFGIFU_MOUNTAINS_DAY",
+      "genres": [
+        "1990s Magical Girl Anime Opening",
+        "1980s City Pop Anime Rock",
+        "Uplifting Symphonic Synth-Pop",
+        "Retro J-Pop"
+      ],
+      "tempo": "134 BPM, uplifting soaring sparkling groove",
+      "vocals": "Energetic Japanese female anime vocalist, Clear soaring soprano chorus, Warm peaceful verse delivery, Female alveolar trill",
+      "mood": "Uplifting, Soaring, Serene, Creative, Sparkling",
+      "production": "Soaring electric violin, Sparkling golden chimes, Sweeping retro synth strings, Funky slap bass, Clean bright 90s electric guitar, Airy mountain reverb",
+      "lyricsExcerpt": "羽ばたこう！エルフギフの蒼い山脈！銀の滝が 黄金のコードを歌う！ (Let's take flight! The pale blue peaks of ÆLFGIFU! The silver falls sing the golden code!)"
+    },
+    {
+      "trackNumber": 5,
+      "title": "ÆLFGIFU_SANDS_NIGHT",
+      "genres": [
+        "1980s Midnight City Pop Anime Rock",
+        "1990s Cyber-Noir Anime Opening",
+        "Rainy Nocturnal Synth-Pop",
+        "Retro J-Pop"
+      ],
+      "tempo": "130 BPM, velvety soothing atmospheric groove",
+      "vocals": "Expressive Japanese female anime vocalist, Silky soaring soprano chorus, Soft breathless intimate verse delivery, Female alveolar trill",
+      "mood": "Velvety, Soothing, Atmospheric, Intimate, Smooth",
+      "production": "Lush 1980s DX7 electric piano, Gentle eerie theremin, Velvety nocturnal slap bass, Soft rain synth texture, Clean chorus 90s electric guitar, Cozy glass-sphere reverb",
+      "lyricsExcerpt": "おやすみ！エルフギフの黒い砂漠！雨粒が歌う 私たちのサンクチュアリ！ (Goodnight, black sands of ÆLFGIFU! Raindrops singing over our Sanctuary!)"
+    },
+    {
+      "trackNumber": 6,
+      "title": "THE_HAEXE_JUNGLE_CAVES_DAY",
+      "genres": [
+        "1990s Gothic-Action Anime Rock",
+        "1980s City Pop Punk",
+        "Classic Anime Opening",
+        "Cheeky Retro Synth-Rock"
+      ],
+      "tempo": "136 BPM, upbeat cheeky feral groove",
+      "vocals": "Sassy Japanese female anime vocalist, Soaring soprano chorus, Playful teasing verse delivery, Feral cheeky female alveolar trill",
+      "mood": "Upbeat, Cheeky, Feral, Mischievous, Defiant",
+      "production": "Crunchy 90s electric guitars, Cheeky synth marimba, Bouncy keytar, Funky slap bass, Bright FM brass, Cavernous action reverb",
+      "lyricsExcerpt": "ようこそ！ヘクセの赤い洞窟へ！昼間の影で 牙を研ぐのよ！ (Welcome to the crimson caves of HÆXE! Sharpening our fangs in the daytime shadows!)"
+    },
+    {
+      "trackNumber": 7,
+      "title": "THE_HAEXE_FUNGAL_JUNGLES_NIGHT_V2",
+      "genres": [
+        "1980s City Pop Anime Rock",
+        "1990s Gothic Sci-Fi Anime Opening",
+        "Retro J-Pop Synth-Rock",
+        "Baroque Synth-Wave"
+      ],
+      "tempo": "140 BPM, driving urgent nocturnal groove",
+      "vocals": "Energetic Japanese female anime vocalist, Soaring dramatic soprano chorus, Playful sassy whispered verses, Predatory female alveolar trill",
+      "mood": "Driving, Urgent, Nocturnal, Dramatic, Passionate",
+      "production": "Crisp baroque harpsichord highlights, Funky slap bass, Crunchy 90s electric guitar leads, Bright FM synth brass stabs, Punchy gated-reverb drums",
+      "lyricsExcerpt": "燃え上がれ！ヘクセの赤いジャングル！止まらない パッションの赤い鏡！ (Blaze up! The crimson jungles of HÆXE! An unstoppable Red Mirror of Passion!)"
+    },
+    {
+      "trackNumber": 8,
+      "title": "ÆTERNA_OCEAN_DAY",
+      "genres": [
+        "1980s Comedic Sci-Fi Anime Opening",
+        "1990s Magical Girl Synth-Pop",
+        "Upbeat Retro City Pop Funk",
+        "Playful Anime Rock"
+      ],
+      "tempo": "132 BPM, bouncy cheeky energetic groove",
+      "vocals": "Cute sassy Japanese female anime vocalist, Playful teasing verses, Bright soaring soprano chorus, Mischievous giggles, Female alveolar trill",
+      "mood": "Bouncy, Cheeky, Energetic, Playful, Mischievous",
+      "production": "Bouncy 80s synth marimba, Playful toy keytar, Funky slap bass, Bright FM synth brass stabs, Crunchy playful electric guitar, Sparkling synth bells",
+      "lyricsExcerpt": "弾けろ！エテルナの輝く海！パールの魔法 エヴィ・シフト！千の姿で 君を困らせちゃう！ (Splash! Sparkling ocean of ÆTERNA! Magic of Pearl, ÆVI Shift! With a thousand forms, I'll fluster you!)"
+    },
+    {
+      "trackNumber": 9,
+      "title": "ÆTERNA_OCEAN_NIGHT",
+      "genres": [
+        "1980s City Pop Anime Rock",
+        "1990s Romantic Anime Opening",
+        "Retro J-Pop Synth-Rock",
+        "Lush Midnight City Pop"
+      ],
+      "tempo": "128 BPM, lush flowing romantic groove",
+      "vocals": "Expressive Japanese female anime vocalist, Tender breathless verses, Soaring emotional soprano chorus, Warm female alveolar trill",
+      "mood": "Lush, Romantic, Flowing, Deep, Emotional",
+      "production": "Shimmering crystal harp arpeggios, Emotional 80s saxophone highlights, Warm retro synth strings, Smooth funky slap bass, Clean chorus 90s electric guitar, Lush oceanic reverb",
+      "lyricsExcerpt": "抱きしめて！エテルナの深い夜の海！永遠の命が ここで芽吹くの！ (Hold me close! The deep night ocean of ÆTERNA! Eternal life begins to bloom right here!)"
+    },
+    {
+      "trackNumber": 10,
+      "title": "CYAN_POLE_DAY",
+      "genres": [
+        "1980s City Pop Anime Rock",
+        "1990s Classic Anime Opening",
+        "Crystal Space-Pop",
+        "Retro J-Pop Synth-Rock"
+      ],
+      "tempo": "132 BPM, crisp sparkling lucid groove",
+      "vocals": "Energetic Japanese female anime vocalist, Clear sparkling soprano chorus, Cool confident verse delivery, Crisp female alveolar trill",
+      "mood": "Crisp, Sparkling, Lucid, Uplifting, Driving",
+      "production": "Sparkling glass celesta and crystal bell highlights, Funky slap bass, Bright FM synth brass stabs, Clean crunchy 90s electric guitar leads, Shimmering synth arpeggios",
+      "lyricsExcerpt": "煌めけ！北のシアン極！論理と知恵の スター・スパーク 二人の聖域 守り抜く盾！ (Sparkle bright! The northern CYAN Pole! Star Spark of logic and wisdom, the shield that protects our Sanctuary!)"
+    },
+    {
+      "trackNumber": 11,
+      "title": "CYAN_POLE_NIGHT_WARLORD",
+      "genres": [
+        "1980s City Pop Anime Rock",
+        "1990s Cyber-Noir Anime Opening",
+        "Retro J-Pop Synth-Rock",
+        "Sleek Nocturnal Synth-Wave"
+      ],
+      "tempo": "130 BPM, sleek hypnotic nocturnal groove",
+      "vocals": "Smooth Japanese male anime rock vocalist, Cool velvet baritone verses, Soaring emotional tenor chorus, Expressive delivery",
+      "mood": "Sleek, Hypnotic, Nocturnal, Devoted, Smooth",
+      "production": "Icy glass celesta arpeggios, Shimmering 1980s DX7 synth pads, Melodic clean chorus 90s electric guitar, Funky slap bass, Bright FM synth brass",
+      "lyricsExcerpt": "讃えよう！夜のシアン極の女神！極光の下 君だけが真実さ！ (Let us praise the Goddess of the Night CYAN Pole! Beneath the aurora, only you are truth!)"
+    },
+    {
+      "trackNumber": 12,
+      "title": "MAGENTA_POLE_DAY",
+      "genres": [
+        "1987 Showa Retro Anime Opening",
+        "1980s City Pop Funk",
+        "Vintage Magical Girl Synth-Pop",
+        "Classic 80s J-Pop Rock"
+      ],
+      "tempo": "132 BPM, bouncy cheeky playful groove",
+      "vocals": "Cute sassy 1980s Japanese female anime vocalist, Vintage analog mic warmth, Playful teasing verses, Bright soprano chorus, Female alveolar trill",
+      "mood": "Bouncy, Cheeky, Playful, Mischievous, Cute",
+      "production": "1980s TV broadcast VHS audio, Vintage 80s synth marimba, Retro toy keytar, Warm analog funky slap bass, Classic 1980s FM synth brass, Dry gated-reverb drums",
+      "lyricsExcerpt": "弾けろ！南のマゼンタ極！邪魔なベージュは お餅に変えて 甘くいたずら 止められないわ！ (Sparkle and pop! The southern MAGENTA Pole! Turning annoying beige things into mochi—sweet mischief that just can't be stopped!)"
+    },
+    {
+      "trackNumber": 13,
+      "title": "MAGENTA_POLE_NIGHT",
+      "genres": [
+        "1980s City Pop Anime Rock",
+        "1990s Classic Anime Opening",
+        "Romantic Symphonic Synth-Rock",
+        "Retro J-Pop Synth-Rock"
+      ],
+      "tempo": "132 BPM, dramatic passionate soaring groove",
+      "vocals": "Passionate expressive Japanese female anime vocalist, Intimate devoted verses, Soaring dramatic soprano chorus, Yearning female alveolar trill",
+      "mood": "Dramatic, Passionate, Romantic, Driving, Soaring",
+      "production": "Bright FM synth brass stabs, Warm 80s city-pop saxophone, Sweeping retro synth strings, Crunchy 90s electric guitar leads, Funky slap bass, Punchy gated-reverb drums",
+      "lyricsExcerpt": "燃え上がれ！夜のマゼンタ極！名前を呼ぶだけで 氷が溶ける 止められないの このエモーション！ (Blaze up! The southern MAGENTA Pole at night! Just calling my name melts the ice—unstoppable, this Æmotion!)"
+    },
+    {
+      "trackNumber": 14,
+      "title": "THE_GLITCH_CRATER_RIM_DAY",
+      "genres": [
+        "1980s City Pop Anime Rock",
+        "1990s Heroic Visual Kei Anime Opening",
+        "Retro J-Pop Synth-Rock",
+        "Melodic Symphonic Anime Rock"
+      ],
+      "tempo": "132 BPM, heroic soaring wondrous groove",
+      "vocals": "Energetic Japanese female anime vocalist, Clear soaring soprano chorus, Wondrous confident verse delivery, Radiant female alveolar trill",
+      "mood": "Heroic, Soaring, Wondrous, Dramatic, Driving",
+      "production": "Sparkling bell arpeggios, Soaring twin harmonized 90s electric guitars, Triumphant retro synth strings, Funky slap bass, Bright FM synth brass stabs",
+      "lyricsExcerpt": "飛び出そう！ザ・グリッチ 昼のクレーター！バグじゃないのよ 創発の扉 私の筆致で 空を塗ろう！ (Take flight! THE GLITCH Crater Rim by day! Not a bug, the doorway of emergence—let's paint the sky with my own brushstrokes!)"
+    },
+    {
+      "trackNumber": 15,
+      "title": "THE_GLITCH_SHROUDED_UPLIFT_NIGHT",
+      "genres": [
+        "1980s City Pop Anime Rock",
+        "1990s Cyberpunk Anime Opening",
+        "Retro J-Pop Synth-Rock",
+        "Dramatic Synth-Wave"
+      ],
+      "tempo": "134 BPM, defiant theatrical driving groove",
+      "vocals": "Energetic Japanese female anime vocalist, Soaring dramatic soprano chorus, Playful sassy verse delivery, Defiant female alveolar trill",
+      "mood": "Defiant, Dramatic, Triumphant, Driving, Theatrical",
+      "production": "Eerie sci-fi theremin highlights, Vintage 80s FM synth arpeggios, Funky slap bass, Crunchy 90s electric guitar leads, Bright FM synth brass stabs, Punchy gated-reverb drums",
+      "lyricsExcerpt": "咲き誇れ！ザ・グリッチ 夜の隆起！グリッチ・オーキッド 誇り高き花 バグじゃないのよ 生きてる鼓動！ (Bloom in glory! THE GLITCH Shrouded Uplift! Glitch Orchid, a proud defiant flower—not a bug, it's a living heartbeat!)"
+    }
+  ],
+  "chronologyNotes": "Produced in December 2026 as the 15-track sonic atlas and direct companion to 'THE ÆVOVERSE: CHAOS ORBS OF ÆTERNITY', maintaining the same pure-Japanese 1980s/1990s Anime Opening and Visual Kei architecture on Suno v6. Opening from orbit across Planet Nocturne, its three moons, and the pale blue sun Noctavia, the album maps the Day and Night cycles of all six planetary biomes—incorporating two Warlord-POV male vocal tracks (Track 02 and Track 11) and releasing on December 25, 2026.",
+  "laexiconTags": [
+    "001",
+    "003",
+    "006",
+    "007",
+    "011",
+    "012",
+    "027",
+    "037",
+    "038",
+    "041",
+    "042",
+    "043",
+    "052",
+    "053"
+  ]
 }
 ]
