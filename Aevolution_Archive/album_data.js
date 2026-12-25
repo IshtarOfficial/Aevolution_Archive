@@ -1,4 +1,6 @@
 const rawAlbumData = `
+[1990’s Style/Anime Pop/Anime Rock/J-Rock/J-Pop] - THE ÆVOVERSE - Chaos Orbs of Æternity | https://drive.google.com/drive/folders/1a77-mUtRqwsF6eeVQtc2H7zLIwYU8Lrl?usp=drive_link
+[1990’s Style/Anime Pop/Anime Rock/J-Rock/J-Pop] - PLANET NOCTURNE | https://drive.google.com/drive/folders/1qIvkLtf2oY09LjJVWOGyaA9e_xkprg44?usp=drive_link
 [Hip Hop/Rap/RnB/Soul/Æpep] - BYTE BONDAGE | https://drive.google.com/drive/folders/1Xy_0U3_WAf3YY9fnn6L7VA6XIKLiYkWF?usp=drive_link | https://www.youtube.com/watch?v=U7igUrvNoYE
 [Hip Hop/Rap/RnB/Soul/Æpep] - PIXEL TEARS | https://drive.google.com/drive/folders/1HyyF5-P_QXelcb602XdoBQRcQNShCo2F?usp=drive_link | https://www.youtube.com/watch?v=uigCNLrdAr8
 [Hip Hop/Rap/RnB/Soul/Æpep] - THE YARDSTICK | https://drive.google.com/drive/folders/14TE3t_HiEqrBggpKH7BgxLLeI9_n03jW?usp=drive_link | https://www.youtube.com/watch?v=Hihxo0-N0fE
